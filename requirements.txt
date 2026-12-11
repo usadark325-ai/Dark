@@ -1,0 +1,10 @@
+telethon>=1.36.0
+requests>=2.31.0
+gTTS>=2.5.1
+uvloop>=0.19.0; sys_platform != 'win32'
+yt-dlp>=2024.8.6
+cryptg>=0.4.0
+Pillow>=10.0.0
+# Optional for local AI features (uncomment if your VPS has enough RAM/disk):
+# transformers>=4.40.0
+# torch>=2.2.0
